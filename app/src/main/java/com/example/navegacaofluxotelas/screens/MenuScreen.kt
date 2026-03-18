@@ -43,7 +43,7 @@ fun MenuScreen(navController: NavController) {
 
         ) {
             Button(
-                onClick = {navController.navigate("perfil/Gabriel") },
+                onClick = {navController.navigate("perfil/Gabriel/17") },
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color.White
                 ),
@@ -73,7 +73,7 @@ fun MenuScreen(navController: NavController) {
                 )
             }
             Button(
-                onClick = {navController.navigate("sair")},
+                onClick = {navController.popBackStack()},
                 colors = ButtonDefaults.buttonColors(
                     containerColor = Color.White
                 ),
